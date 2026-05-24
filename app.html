@@ -194,6 +194,9 @@
       text-transform: uppercase;
       letter-spacing: .08em;
     }
+    .reference h2.reference-subheading {
+      margin-top: 20px;
+    }
     .reference-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(180px, 1fr));
@@ -251,11 +254,28 @@
       font-size: 12px;
       line-height: 1.4;
     }
+    .reference-list {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+      max-width: 980px;
+    }
+    .reference-list li {
+      margin-bottom: 7px;
+    }
     .reference-links a {
       color: var(--blue);
       text-decoration: none;
     }
-    .reference-links a:hover {
+    .reference-list a,
+    .reference-links a:hover,
+    .reference-list a:hover {
+      color: var(--blue);
+    }
+    .reference-links a:hover,
+    .reference-list a:hover {
       text-decoration: underline;
     }
     @media (max-width: 980px) {
@@ -409,6 +429,43 @@
           <em>HPB (Oxford)</em>. 2014;16(5):439-447.
           <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4008162/" target="_blank" rel="noopener">Full text</a>
         </div>
+        <h2 class="reference-subheading">Y-90 Partition Dosimetry References</h2>
+        <ol class="reference-list">
+          <li>
+            Ho S, Lau WY, Leung TWT, Chan M, Ngar YK, Johnson PJ, Li AKC. Partition model for estimating radiation doses from yttrium-90 microspheres in treating hepatic tumours.
+            <em>European Journal of Nuclear Medicine</em>. 1996;23(8):947-952.
+            <a href="https://doi.org/10.1007/BF01084369" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Ho S, Lau WY, Leung TWT, Chan M, Johnson PJ, Li AKC. Clinical evaluation of the partition model for estimating radiation doses from yttrium-90 microspheres in the treatment of hepatic cancer.
+            <em>European Journal of Nuclear Medicine</em>. 1997;24:293-298.
+            <a href="https://doi.org/10.1007/BF01728766" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Chiesa C, Sjogreen-Gleisner K, Walrand S, et al. EANM dosimetry committee series on standard operational procedures: a unified methodology for 99mTc-MAA pre- and 90Y peri-therapy dosimetry in liver radioembolization with 90Y microspheres.
+            <em>EJNMMI Physics</em>. 2021;8:77.
+            <a href="https://doi.org/10.1186/s40658-021-00394-3" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Weber M, Lam M, Chiesa C, et al. EANM procedure guideline for the treatment of liver cancer and liver metastases with intra-arterial radioactive compounds.
+            <em>European Journal of Nuclear Medicine and Molecular Imaging</em>. 2022;49(5):1682-1699.
+            <a href="https://doi.org/10.1007/s00259-021-05600-z" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Levillain H, Bagni O, Deroose CM, et al. International recommendations for personalised selective internal radiation therapy of primary and metastatic liver diseases with yttrium-90 resin microspheres.
+            <em>European Journal of Nuclear Medicine and Molecular Imaging</em>. 2021;48:1570-1584.
+            <a href="https://doi.org/10.1007/s00259-020-05163-5" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Dieudonne A, Sanchez-Garcia M, Bando-Delaunay A, Lebtahi R. Concepts and methods for the dosimetry of radioembolisation of the liver with Y-90-loaded microspheres.
+            <em>Frontiers in Nuclear Medicine</em>. 2022;2:998793.
+            <a href="https://doi.org/10.3389/fnume.2022.998793" target="_blank" rel="noopener">DOI</a>
+          </li>
+          <li>
+            Sirtex Medical. SIR-Spheres microspheres instructions for use. Product labeling reference for activity calculation, lung shunt, and partition-model workflow.
+            <a href="https://sirtex.com/media/ka0f3aaz/ifu-006-row-sir-spheres-microspheres-ifu-for-row.pdf" target="_blank" rel="noopener">IFU PDF</a>
+          </li>
+        </ol>
       </section>
       <p class="note">
         Research and independent checking tool only. Verify all equations, assumptions, device labeling,
